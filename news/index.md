@@ -4,6 +4,8 @@
 
 ## intraclass 0.2.0
 
+CRAN release: 2026-10-20
+
 ### Breaking changes
 
 - The result classes now start with the package name.
